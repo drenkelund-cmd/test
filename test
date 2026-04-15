@@ -1,1 +1,4 @@
-npx create-next-app@latest juice-co
+cd juice-co
+git init
+git add .
+git commit -m "Initial Juice CO website"
